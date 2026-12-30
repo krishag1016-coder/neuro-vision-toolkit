@@ -1,2 +1,5 @@
-# neuro-vision-toolkit
-Python &amp; MATLAB demos for fMRI decoding, sketch feature extraction, and EEG spectral analysis.
+# Neuro-Vision & Neural Signal Processing Toolkit
+
+A collection of computational neuroscience and computer vision demos built in python and MATLAB while preparing for visual perception and neuroimaging research.
+
+## Case Studies
